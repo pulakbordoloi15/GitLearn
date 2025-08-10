@@ -1,0 +1,3 @@
+[submodule "my_submoule"]
+	path = my_submoule
+	url = https://github.com/pulakbordoloi15/my_submodule.git
